@@ -1,0 +1,8 @@
+The implementation focuses on a seamless, event-driven architecture for lead intake and automated audit generation.
+
+1. **Service Layer Separation**: Separated logic for scraping, AI generation, and external integrations (Google, Email) ensures maintainability.
+2. **Robust Scraping**: Used Cheerio with a custom User-Agent to handle most public company websites without the overhead of Puppeteer in a containerized environment.
+3. **Dual AI Strategy**: Implemented fallback logic for OpenAI and Gemini to ensure the audit engine is always online.
+4. **Design Philosophy**: Applied a "Swiss/Modern" aesthetic using Space Grotesk and Inter fonts, with a focus on high contrast and clean information hierarchy.
+5. **Security**: Environment variables are managed server-side, never exposed to the client. Form validation is handled via Zod on both ends.
+6. **Automation**: The bonus requirements for Google Sheets logging and Drive archiving were integrated directly into the post-audit success pipeline.

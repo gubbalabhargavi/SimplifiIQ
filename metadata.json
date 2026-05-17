@@ -1,0 +1,8 @@
+{
+  "name": "SimplifIQ AI Audit",
+  "description": "AI-powered lead intake and automated business audit platform. Automatically generates personalized company reports, sends PDF audits, and logs data to Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
